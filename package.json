@@ -2,20 +2,17 @@
   "name": "dsh-subfolders",
   "version": "0.1.0",
   "description": "Subfolder workspace tree and human sorting for DeepSeek Harness.",
-  "icon": "./icon.svg",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
-    "./icon.svg": "./icon.svg",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./locale/*.json": "./locale/*.json",
     "./package.json": "./package.json"
   },
   "files": [
-    "icon.svg",
     "lib",
     "locale",
     "meta",
